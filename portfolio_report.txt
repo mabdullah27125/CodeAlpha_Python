@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT
+========================================
+AAPL | Qty:7 | Price:$180 | Value:$1260
+MSFT | Qty:12 | Price:$420 | Value:$5040
+
+Total Value: $6300
